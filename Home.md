@@ -1,5 +1,5 @@
 ## Issue Distribution
-Michael Bruno
-* Diff Display (required)
-* Improve Autojudge (required)
-* Per Problem Time Limits (warmup)
+__Michael Bruno__
+* Diff Display _(required)_
+* Improve Autojudge _(required)_
+* Per Problem Time Limits _(warmup)_
