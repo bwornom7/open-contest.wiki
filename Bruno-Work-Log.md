@@ -1,3 +1,5 @@
+## Total: 18 hours
+
 **April 7, 2019 (2 hours)**
 * Environment and Docker Setup and navigation
 
@@ -20,5 +22,3 @@
 
 **April 15, 2019 (1 hour)**
 * Complete my merges
-
-## Total: 18 hours
