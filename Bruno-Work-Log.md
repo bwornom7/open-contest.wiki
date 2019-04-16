@@ -21,4 +21,4 @@
 **April 15, 2019 (1 hour)**
 * Complete my merges
 
-##Total: 18 hours
+## Total: 18 hours
